@@ -1,0 +1,1 @@
+Esse é um projeto feito na faculdade baseado em identificar uma massa de um pendulo de cor laranja e desenhar gráficos da posição central nos dois eixos
